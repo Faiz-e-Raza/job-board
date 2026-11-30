@@ -1,7 +1,151 @@
 {
-  "generated_at": "2026-11-29T15:56:04.336187+00:00",
-  "count": 221,
+  "generated_at": "2026-11-30T19:49:39.006198+00:00",
+  "count": 224,
   "jobs": [
+    {
+      "source": "RemoteOK",
+      "title": "Leadership Recruiter, R&D",
+      "company": "TRM Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-leadership-recruiter-rd-trm-labs-1138347",
+      "tags": [
+        "exec"
+      ],
+      "category": "Human Resources",
+      "experience_level": "Senior",
+      "location_country": "Other / Unspecified",
+      "location_area": "US Only",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-29T19:40:47+00:00"
+    },
+    {
+      "source": "RemoteOK",
+      "title": "Fieldglass/Beeline/VNDLY Technology Consultant",
+      "company": "Allegis Global Solutions",
+      "url": "https://remoteOK.com/remote-jobs/remote-fieldglass-beeline-vndly-technology-consultant-allegis-global-solutions-1138343",
+      "tags": [
+        "programming"
+      ],
+      "category": "Other",
+      "experience_level": "Mid",
+      "location_country": "Other / Unspecified",
+      "location_area": "US Only",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-29T03:40:44+00:00"
+    },
+    {
+      "source": "RemoteOK",
+      "title": "Regional Payroll Director, Americas",
+      "company": "NielsenIQ",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-payroll-director-americas-nielseniq-1138342",
+      "tags": [
+        "programming"
+      ],
+      "category": "Accounting & Finance",
+      "experience_level": "Senior",
+      "location_country": "Other / Unspecified",
+      "location_area": "US Only",
+      "remote": true,
+      "salary_min": 132000,
+      "salary_max": 182000,
+      "currency": "USD",
+      "date_posted": "2026-11-29T03:20:43+00:00"
+    },
+    {
+      "source": "RemoteOK",
+      "title": "Data Analyst - Platform Migration",
+      "company": "Veremark",
+      "url": "https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339",
+      "tags": [
+        "programming"
+      ],
+      "category": "Other",
+      "experience_level": "Mid",
+      "location_country": "Other / Unspecified",
+      "location_area": "UK Only",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-29T02:20:43+00:00"
+    },
+    {
+      "source": "RemoteOK",
+      "title": "Principal Backend Architect â Rust & Distributed Systems",
+      "company": "Travoom",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-backend-architect-rust-distributed-systems-travoom-1138338",
+      "tags": [
+        "programming"
+      ],
+      "category": "Technology",
+      "experience_level": "Senior",
+      "location_country": "Other / Unspecified",
+      "location_area": "US Only",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-29T02:00:51+00:00"
+    },
+    {
+      "source": "RemoteOK",
+      "title": "Senior Product Designer - Travel & Hospitality",
+      "company": "Truelogic Software",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-designer-travel-hospitality-truelogic-software-1138334",
+      "tags": [
+        "exec"
+      ],
+      "category": "Design",
+      "experience_level": "Senior",
+      "location_country": "Other / Unspecified",
+      "location_area": "Latin America",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-29T00:40:38+00:00"
+    },
+    {
+      "source": "RemoteOK",
+      "title": "Senior Full-Stack Engineer (React/Next.js) - Media Production",
+      "company": "Truelogic Software",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333",
+      "tags": [
+        "exec"
+      ],
+      "category": "Technology",
+      "experience_level": "Senior",
+      "location_country": "Other / Unspecified",
+      "location_area": "Latin America",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-29T00:20:38+00:00"
+    },
+    {
+      "source": "RemoteOK",
+      "title": "Senior Full-stack Engineer (Python/React) - Advertising",
+      "company": "Truelogic Software",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332",
+      "tags": [
+        "exec"
+      ],
+      "category": "Technology",
+      "experience_level": "Senior",
+      "location_country": "Other / Unspecified",
+      "location_area": "Latin America",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-29T00:00:47+00:00"
+    },
     {
       "source": "RemoteOK",
       "title": "Appointment Setter",
@@ -44,42 +188,6 @@
     },
     {
       "source": "RemoteOK",
-      "title": "Clinical Account Executive, Oncology - Charlotte, NC",
-      "company": "AbbVie",
-      "url": "https://remoteOK.com/remote-jobs/remote-clinical-account-executive-oncology-charlotte-nc-abbvie-1138255",
-      "tags": [
-        "sales"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "Other / Unspecified",
-      "location_area": "US Only",
-      "remote": true,
-      "salary_min": 132000,
-      "salary_max": 238000,
-      "currency": "USD",
-      "date_posted": "2026-11-28T07:20:37+00:00"
-    },
-    {
-      "source": "RemoteOK",
-      "title": "Specialty Representative - Virology HCV - (Greater Seattle, Tacoma, WA, Alaska)",
-      "company": "AbbVie",
-      "url": "https://remoteOK.com/remote-jobs/remote-specialty-representative-virology-hcv-greater-seattle-tacoma-wa-alaska-abbvie-1138254",
-      "tags": [
-        "sales"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "Other / Unspecified",
-      "location_area": "US Only",
-      "remote": true,
-      "salary_min": 96000,
-      "salary_max": 174000,
-      "currency": "USD",
-      "date_posted": "2026-11-28T07:00:45+00:00"
-    },
-    {
-      "source": "RemoteOK",
       "title": "Account Manager",
       "company": "Veremark",
       "url": "https://remoteOK.com/remote-jobs/remote-account-manager-veremark-1138253",
@@ -98,24 +206,6 @@
     },
     {
       "source": "RemoteOK",
-      "title": "Clinical Sales Representative",
-      "company": "Intuitive",
-      "url": "https://remoteOK.com/remote-jobs/remote-clinical-sales-representative-intuitive-1138252",
-      "tags": [
-        "sales"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "Other / Unspecified",
-      "location_area": "UK Only",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-28T06:20:37+00:00"
-    },
-    {
-      "source": "RemoteOK",
       "title": "Endoluminal Sales Representative",
       "company": "Intuitive",
       "url": "https://remoteOK.com/remote-jobs/remote-endoluminal-sales-representative-intuitive-1138251",
@@ -131,24 +221,6 @@
       "salary_max": null,
       "currency": null,
       "date_posted": "2026-11-28T06:00:45+00:00"
-    },
-    {
-      "source": "RemoteOK",
-      "title": "Clinical Account Executive, Oncology - New Jersey",
-      "company": "AbbVie",
-      "url": "https://remoteOK.com/remote-jobs/remote-clinical-account-executive-oncology-new-jersey-abbvie-1138250",
-      "tags": [
-        "sales"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "Other / Unspecified",
-      "location_area": "US Only",
-      "remote": true,
-      "salary_min": 132000,
-      "salary_max": 238000,
-      "currency": "USD",
-      "date_posted": "2026-11-28T05:40:37+00:00"
     },
     {
       "source": "RemoteOK",
@@ -900,24 +972,6 @@
     },
     {
       "source": "RemoteOK",
-      "title": "Social Media & Community Manager",
-      "company": "The Global Talent Co.",
-      "url": "https://remoteOK.com/remote-jobs/remote-social-media-community-manager-the-global-talent-co-1138206",
-      "tags": [
-        "marketing"
-      ],
-      "category": "Marketing",
-      "experience_level": "Mid",
-      "location_country": "Other / Unspecified",
-      "location_area": "Africa",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-27T01:00:40+00:00"
-    },
-    {
-      "source": "RemoteOK",
       "title": "VP of Brand and Communications",
       "company": "Oscilar",
       "url": "https://remoteOK.com/remote-jobs/remote-vp-of-brand-and-communications-oscilar-1138205",
@@ -933,24 +987,6 @@
       "salary_max": 329600,
       "currency": "USD",
       "date_posted": "2026-11-27T00:40:38+00:00"
-    },
-    {
-      "source": "RemoteOK",
-      "title": "Account Manager - Poland",
-      "company": "ElevenLabs",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-manager-poland-elevenlabs-1138204",
-      "tags": [
-        "sales"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "Europe",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-27T00:20:36+00:00"
     },
     {
       "source": "RemoteOK",
@@ -1058,24 +1094,6 @@
       "salary_max": null,
       "currency": null,
       "date_posted": "2026-11-26T15:00:15+00:00"
-    },
-    {
-      "source": "RemoteOK",
-      "title": "Account Manager - UK/I",
-      "company": "ElevenLabs",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-manager-uk-i-elevenlabs-1138194",
-      "tags": [
-        "sales"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "Other / Unspecified",
-      "location_area": "UK Only",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-26T14:40:47+00:00"
     },
     {
       "source": "RemoteOK",
@@ -1601,24 +1619,6 @@
     },
     {
       "source": "RemoteOK",
-      "title": "Brazilian Subject Matter Expert in Fandoms (Music, Pop, Disney & Political Memes)",
-      "company": "Welo Data",
-      "url": "https://remoteOK.com/remote-jobs/remote-brazilian-subject-matter-expert-in-fandoms-music-pop-disney-political-memes-welo-data-1138163",
-      "tags": [
-        "marketing"
-      ],
-      "category": "Marketing",
-      "experience_level": "Senior",
-      "location_country": "Other / Unspecified",
-      "location_area": "US Only",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-26T04:20:10+00:00"
-    },
-    {
-      "source": "RemoteOK",
       "title": "Brazilian Subject Matter Expert in Games, Puzzles & Play",
       "company": "Welo Data",
       "url": "https://remoteOK.com/remote-jobs/remote-brazilian-subject-matter-expert-in-games-puzzles-play-welo-data-1138162",
@@ -1673,24 +1673,6 @@
     },
     {
       "source": "RemoteOK",
-      "title": "Manager, Technical Support",
-      "company": "Coupa",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-technical-support-coupa-1138159",
-      "tags": [
-        "customer support"
-      ],
-      "category": "Customer Support",
-      "experience_level": "Mid",
-      "location_country": "Other / Unspecified",
-      "location_area": "US Only",
-      "remote": true,
-      "salary_min": 104000,
-      "salary_max": 145333,
-      "currency": "USD",
-      "date_posted": "2026-11-26T03:00:21+00:00"
-    },
-    {
-      "source": "RemoteOK",
       "title": "Consultant - People Science",
       "company": "Veeva Systems",
       "url": "https://remoteOK.com/remote-jobs/remote-consultant-people-science-veeva-systems-1138158",
@@ -1742,42 +1724,6 @@
       "salary_max": null,
       "currency": null,
       "date_posted": "2026-11-26T02:00:13+00:00"
-    },
-    {
-      "source": "RemoteOK",
-      "title": "Director of Strategic Accounts, South/Central (TOLA)",
-      "company": "Jobgether",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-of-strategic-accounts-south-central-tola-jobgether-1138155",
-      "tags": [
-        "sales"
-      ],
-      "category": "Sales",
-      "experience_level": "Senior",
-      "location_country": "Other / Unspecified",
-      "location_area": "US Only",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-26T01:40:12+00:00"
-    },
-    {
-      "source": "RemoteOK",
-      "title": "Traveling Account Executive - Neurology/Rare Disease",
-      "company": "Jobgether",
-      "url": "https://remoteOK.com/remote-jobs/remote-traveling-account-executive-neurology-rare-disease-jobgether-1138154",
-      "tags": [
-        "sales"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "Other / Unspecified",
-      "location_area": "US Only",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-26T01:20:11+00:00"
     },
     {
       "source": "RemoteOK",
@@ -1852,105 +1798,120 @@
       "date_posted": "2026-11-25T14:20:27+00:00"
     },
     {
+      "source": "RemoteOK",
+      "title": "Creative Director",
+      "company": "Luxury Presence",
+      "url": "https://remoteOK.com/remote-jobs/remote-creative-director-luxury-presence-1138146",
+      "tags": [
+        "marketing"
+      ],
+      "category": "Marketing",
+      "experience_level": "Senior",
+      "location_country": "Other / Unspecified",
+      "location_area": "US Only",
+      "remote": true,
+      "salary_min": 185000,
+      "salary_max": 215000,
+      "currency": "USD",
+      "date_posted": "2026-11-25T14:01:01+00:00"
+    },
+    {
+      "source": "RemoteOK",
+      "title": "Account Executive",
+      "company": "IDMWORKS",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-idmworks-1138145",
+      "tags": [
+        "sales"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "Other / Unspecified",
+      "location_area": "US Only",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-25T14:00:56+00:00"
+    },
+    {
+      "source": "RemoteOK",
+      "title": "Lifecycle Marketing Manager",
+      "company": "Lifeforce",
+      "url": "https://remoteOK.com/remote-jobs/remote-lifecycle-marketing-manager-lifeforce-1138144",
+      "tags": [
+        "marketing"
+      ],
+      "category": "Marketing",
+      "experience_level": "Mid",
+      "location_country": "Other / Unspecified",
+      "location_area": "US Only",
+      "remote": true,
+      "salary_min": 85000,
+      "salary_max": 135000,
+      "currency": "USD",
+      "date_posted": "2026-11-25T13:40:34+00:00"
+    },
+    {
       "source": "Arbeitnow",
-      "title": "Data & Business Analyst – Agrarberatung (m/w/d)",
-      "company": "Claudius Wurth Agrarberatung",
-      "url": "https://www.arbeitnow.com/jobs/companies/claudius-wurth-agrarberatung/data-business-analyst-agrarberatung-berlin-241671",
+      "title": "Senior Google Ads Manager:in / Account Strateg:in (m/w/d), 100% Remote",
+      "company": "Beilmann Marketing GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/beilmann-marketing-gmbh/senior-google-ads-managerin-account-strategin-100-remote-berlin-439316",
       "tags": [
         "Remote",
-        "Business Analyst"
+        "Marketing and Communication"
       ],
-      "category": "Other",
-      "experience_level": "Mid",
+      "category": "Marketing",
+      "experience_level": "Senior",
       "location_country": "Germany",
       "location_area": "Berlin",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
       "currency": null,
-      "date_posted": "2026-11-29"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Arbeitnow",
-      "title": "AI Solution Architect (m/w/d)",
-      "company": "virtual7 GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-435927",
+      "title": "(Senior) Performance Marketing Manager (m/w/d)",
+      "company": "Headstart Collective GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/headstart-collective-gmbh/senior-performance-marketing-manager-berlin-230856",
       "tags": [
-        "Customer Cluster Environment",
-        "Transportation & Energy",
-        "Remote"
+        "Remote",
+        "Online Marketing"
       ],
-      "category": "Other",
+      "category": "Marketing",
       "experience_level": "Senior",
-      "location_country": "Other / Unspecified",
-      "location_area": "Homeoffice",
+      "location_country": "Germany",
+      "location_area": "Berlin",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
       "currency": null,
-      "date_posted": "2026-11-29"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Arbeitnow",
-      "title": "Senior Oracle Data Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-430239",
+      "title": "Enterprise Account Executive, FSI",
+      "company": "Anaplan",
+      "url": "https://www.arbeitnow.com/jobs/companies/anaplan/remote-enterprise-account-executive-fsi-470133",
       "tags": [
-        "Customer Cluster Finance",
-        "Remote"
+        "Field Sales"
       ],
-      "category": "Accounting & Finance",
-      "experience_level": "Senior",
-      "location_country": "Other / Unspecified",
-      "location_area": "Homeoffice",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Arbeitnow",
-      "title": "Detection & Security Automation Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409",
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "category": "Technology",
+      "category": "Sales",
       "experience_level": "Mid",
-      "location_country": "Other / Unspecified",
-      "location_area": "Homeoffice",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Arbeitnow",
-      "title": "Senior Data Scientist",
-      "company": "Duck Duck Go",
-      "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-data-scientist-476639",
-      "tags": [
-        "Data Science"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
       "location_country": "Remote",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
       "currency": null,
-      "date_posted": "2026-11-29"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Arbeitnow",
-      "title": "Senior Product Engineer, IMS (all genders)",
-      "company": "Distribusion Technologies",
-      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-product-engineer-ims-all-genders-berlin-209908",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+      "company": "Makersite GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-495921",
       "tags": [
         "Technology",
         "Remote"
@@ -1963,16 +1924,93 @@
       "salary_min": null,
       "salary_max": null,
       "currency": null,
-      "date_posted": "2026-11-29"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Arbeitnow",
-      "title": "B2B Marketing Manager (m/w/d) – Leadgenerierung für Shopify & E-Commerce",
-      "company": "ABxpert GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/abxpert-gmbh/b2b-marketing-manager-leadgenerierung-fur-shopify-e-commerce-berlin-362985",
+      "title": "Werkstudent Telefonvertrieb (m/w/d) | B2C Outbound, Follow-ups",
+      "company": "Lovebetter Gesellschaft für männliche Sexualität mbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/lovebetter-gesellschaft-fur-mannliche-sexualitat-mbh/remote-werkstudent-telefonvertrieb-b2c-outbound-follow-ups-berlin-358157",
+      "tags": [
+        "Vertrieb",
+        "Remote"
+      ],
+      "category": "Other",
+      "experience_level": "Mid",
+      "location_country": "Other / Unspecified",
+      "location_area": "Homeoffice",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Arbeitnow",
+      "title": "Junior Creative Strategist - Video Ads für Meta (m/w/d)",
+      "company": "Valkental GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/valkental-gmbh/junior-creative-strategist-video-ads-fur-meta-berlin-495286",
       "tags": [
         "Remote",
-        "Marketing Manager"
+        "Online Marketing"
+      ],
+      "category": "Marketing",
+      "experience_level": "Entry",
+      "location_country": "Germany",
+      "location_area": "Berlin",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Arbeitnow",
+      "title": "Strategischer Produktmanager (m/w/d) Eigenmarken – Produktentwicklung & Sourcing (Remote)",
+      "company": "Updike eCom GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/updike-ecom-gmbh/strategischer-produktmanager-eigenmarken-produktentwicklung-sourcing-remote-berlin-154854",
+      "tags": [
+        "Remote",
+        "Product Management"
+      ],
+      "category": "Other",
+      "experience_level": "Mid",
+      "location_country": "Germany",
+      "location_area": "Berlin",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Arbeitnow",
+      "title": "Account Executive - API Sales",
+      "company": "Modash",
+      "url": "https://www.arbeitnow.com/jobs/companies/modash/remote-account-executive-api-sales-germany-204210",
+      "tags": [
+        "Sales",
+        "Computer Software",
+        "Remote"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "Germany",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Arbeitnow",
+      "title": "Senior Social Media Manager:in (m/w/d)",
+      "company": "RealStudio GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/realstudio-gmbh/senior-social-media-managerin-berlin-400861",
+      "tags": [
+        "Remote",
+        "Social Media Manager"
       ],
       "category": "Marketing",
       "experience_level": "Senior",
@@ -1982,18 +2020,18 @@
       "salary_min": null,
       "salary_max": null,
       "currency": null,
-      "date_posted": "2026-11-28"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Arbeitnow",
-      "title": "Software Engineer (m/w/d) Backend, Security und Infrastruktur, 100 % remote",
-      "company": "ALPHA Software GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/alpha-software-gmbh/software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356",
+      "title": "Performance Marketer (m/w/d) – TikTok & Meta Ads",
+      "company": "RealStudio GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/realstudio-gmbh/performance-marketer-tiktok-meta-ads-berlin-229478",
       "tags": [
         "Remote",
-        "Software Development"
+        "Online Marketing"
       ],
-      "category": "Technology",
+      "category": "Marketing",
       "experience_level": "Mid",
       "location_country": "Germany",
       "location_area": "Berlin",
@@ -2001,72 +2039,17 @@
       "salary_min": null,
       "salary_max": null,
       "currency": null,
-      "date_posted": "2026-11-28"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Arbeitnow",
-      "title": "Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d)",
-      "company": "Rockstardevelopers GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
+      "title": "Mitarbeiter*in für digitales Qualitätsmanagement",
+      "company": "ID consulting",
+      "url": "https://www.arbeitnow.com/jobs/companies/id-consulting/mitarbeiterin-fur-digitales-qualitatsmanagement-berlin-123727",
       "tags": [
         "Remote",
-        "Software Development"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "Germany",
-      "location_area": "Berlin",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-28"
-    },
-    {
-      "source": "Arbeitnow",
-      "title": "Account Executive, Product Sales Specialist (SAAS) - DACH",
-      "company": "Rubrik",
-      "url": "https://www.arbeitnow.com/jobs/companies/rubrik/remote-account-executive-product-sales-specialist-saas-dach-497523",
-      "tags": [
-        "Sales"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "Remote",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-28"
-    },
-    {
-      "source": "Arbeitnow",
-      "title": "Market Lead DACH / Senior Account Executive",
-      "company": "Aquablu B.V",
-      "url": "https://www.arbeitnow.com/jobs/companies/aquablu-bv/remote-market-lead-dach-senior-account-executive-frankfurt-139266",
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "category": "Sales",
-      "experience_level": "Senior",
-      "location_country": "Remote",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-28"
-    },
-    {
-      "source": "Arbeitnow",
-      "title": "BI Development (m/w/d) mit Schwerpunkt KI-Enablement",
-      "company": "EXTERNUM UG (haftungsbeschränkt)",
-      "url": "https://www.arbeitnow.com/jobs/companies/externum-ug-haftungsbeschrankt/bi-development-mit-schwerpunkt-ki-enablement-berlin-307907",
-      "tags": [
-        "Remote",
-        "Business Intelligence"
+        "Quality Assurance",
+        "Inspection"
       ],
       "category": "Other",
       "experience_level": "Mid",
@@ -2076,150 +2059,249 @@
       "salary_min": null,
       "salary_max": null,
       "currency": null,
-      "date_posted": "2026-11-28"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Arbeitnow",
-      "title": "Senior Counsel, EMEA Employment",
-      "company": "veeamsoftware",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/remote-senior-counsel-emea-employment-434831",
-      "tags": [
-        "Legal",
-        "Employment and Immigration 1009610"
-      ],
-      "category": "Other",
-      "experience_level": "Senior",
-      "location_country": "Remote",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Arbeitnow",
-      "title": "Senior Backend Engineer, Core DevOps",
-      "company": "gitlab",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-core-devops-434401",
-      "tags": [
-        "DevOps Engineering"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "Remote",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Arbeitnow",
-      "title": "Demo Architect, EMEA",
-      "company": "gitlab",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-demo-architect-emea-321592",
-      "tags": [
-        "SA"
-      ],
-      "category": "Other",
-      "experience_level": "Senior",
-      "location_country": "Remote",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Arbeitnow",
-      "title": "Presales System Engineer, Territory - PACA (Remote: Marseille or Aix-based)",
-      "company": "purestorage",
-      "url": "https://www.arbeitnow.fr/jobs/companies/purestorage/presales-system-engineer-territory-paca-remote-marseille-or-aix-based-352246",
-      "tags": [
-        "Sales"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "Remote",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Arbeitnow",
-      "title": "Clinical Research Associate II/ Senior Clinical Research Associate",
-      "company": "Precisionmedicinegroup",
-      "url": "https://www.arbeitnow.fr/jobs/companies/precisionmedicinegroup/remote-clinical-research-associate-ii-senior-clinical-research-associate-369028",
-      "tags": [
-        "Clinical Solutions"
-      ],
-      "category": "Other",
-      "experience_level": "Senior",
-      "location_country": "Remote",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-28"
-    },
-    {
-      "source": "Arbeitnow",
-      "title": "Développeur·se Back-end senior : nouvelle app avec +1M users prête à passer un cap !",
-      "company": "iara.",
-      "url": "https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-247663",
+      "title": "Lead Quantum Applications Engineer (m/f/d)",
+      "company": "RhymeQ Technologies GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/rhymeq-technologies-gmbh/lead-quantum-applications-engineer-berlin-212272",
       "tags": [
         "Remote",
         "Software Development"
       ],
       "category": "Technology",
       "experience_level": "Senior",
-      "location_country": "France",
-      "location_area": "Paris",
+      "location_country": "Germany",
+      "location_area": "Berlin",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
       "currency": null,
-      "date_posted": "2026-11-28"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Arbeitnow",
-      "title": "Software Engineer, Clinical AI Devices",
-      "company": "DeepHealth",
-      "url": "https://www.arbeitnow.fr/jobs/companies/deephealth/remote-software-engineer-clinical-ai-devices-paris-414322",
+      "title": "Werkstudent E-Commerce Operations & Digital Projects (m/w/d) 100 % Homeoffice, flexible Arbeitszeit",
+      "company": "Nutrition-Plus GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/nutrition-plus-gmbh/werkstudent-e-commerce-operations-digital-projects-100-homeoffice-flexible-arbeitszeit-berlin-86258",
       "tags": [
-        "R&D",
-        "Remote"
+        "Remote",
+        "Online Marketing"
+      ],
+      "category": "Marketing",
+      "experience_level": "Mid",
+      "location_country": "Germany",
+      "location_area": "Berlin",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Arbeitnow",
+      "title": "Unpaid Internship- AI-Stable diffusion & Generative AI Image generation",
+      "company": "IndieKidz GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-414857",
+      "tags": [
+        "Remote",
+        "Data Scientist"
       ],
       "category": "Technology",
-      "experience_level": "Mid",
+      "experience_level": "Entry",
+      "location_country": "Germany",
+      "location_area": "Berlin",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Arbeitnow",
+      "title": "Senior Paid Social Manager",
+      "company": "Spread Group",
+      "url": "https://www.arbeitnow.com/jobs/companies/spread-group/remote-senior-paid-social-manager-berlin-292790",
+      "tags": [
+        "Marketing",
+        "Remote"
+      ],
+      "category": "Marketing",
+      "experience_level": "Senior",
       "location_country": "Remote",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
       "currency": null,
-      "date_posted": "2026-11-28"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Arbeitnow",
-      "title": "Senior AI Engineer Kunden-Service",
-      "company": "QuBit Consulting & Solutions AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704",
+      "title": "Native Advertising Manager (gn)",
+      "company": "Everlife GmbH (November)",
+      "url": "https://www.arbeitnow.com/jobs/companies/everlife-gmbh-november/native-advertising-manager-gn-berlin-420015",
       "tags": [
-        "AI-Engineering & Adoption",
-        "Remote"
+        "Remote",
+        "Online Marketing"
+      ],
+      "category": "Marketing",
+      "experience_level": "Mid",
+      "location_country": "Germany",
+      "location_area": "Berlin",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Arbeitnow",
+      "title": "Senior Fullstack Developer:in (Java + Spring Boot / Angular)",
+      "company": "Wintama IT Solutions GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/wintama-it-solutions-gmbh/senior-fullstack-developerin-java-spring-boot-angular-grunwald-322893",
+      "tags": [
+        "Remote",
+        "Software Development"
       ],
       "category": "Technology",
       "experience_level": "Senior",
       "location_country": "Other / Unspecified",
-      "location_area": "Homeoffice",
+      "location_area": "Grünwald",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Arbeitnow",
+      "title": "Senior Medical Writer | UK",
+      "company": "TransPerfect",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/transperfect/remote-senior-medical-writer-uk-london-350934",
+      "tags": [
+        "Medical Writing",
+        "Remote"
+      ],
+      "category": "Writing & Content",
+      "experience_level": "Senior",
+      "location_country": "Remote",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Arbeitnow",
+      "title": "RTL Verification Engineer",
+      "company": "Vertical Compute",
+      "url": "https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-rtl-verification-engineer-grenoble-126940",
+      "tags": [
+        "Remote"
+      ],
+      "category": "Technology",
+      "experience_level": "Mid",
+      "location_country": "Remote",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Arbeitnow",
+      "title": "Front End RTL Designer / SoC integration",
+      "company": "Vertical Compute",
+      "url": "https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-front-end-rtl-designer-soc-integration-grenoble-44855",
+      "tags": [
+        "Remote"
+      ],
+      "category": "Design",
+      "experience_level": "Mid",
+      "location_country": "Remote",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Arbeitnow",
+      "title": "Responsable commercial(e) France/      Sales Representative France",
+      "company": "tesa",
+      "url": "https://www.arbeitnow.fr/jobs/companies/tesa/remote-responsable-commerciale-france-sales-representative-france-alfortville-95239",
+      "tags": [
+        "Sales & Marketing Consumer",
+        "Remote"
+      ],
+      "category": "Marketing",
+      "experience_level": "Mid",
+      "location_country": "Remote",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Arbeitnow",
+      "title": "Software Engineer in Test",
+      "company": "Previse Systems AG",
+      "url": "https://www.arbeitnow.ch/jobs/companies/previse-systems-ag/software-engineer-in-test-zurich-81337",
+      "tags": [
+        "Remote",
+        "Quality Assurance",
+        "Inspection"
+      ],
+      "category": "Technology",
+      "experience_level": "Mid",
+      "location_country": "Other / Unspecified",
+      "location_area": "Zürich",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Arbeitnow",
+      "title": "Freelance Product Manager – AI for Quality & Regulatory",
+      "company": "Acodis AG",
+      "url": "https://www.arbeitnow.ch/jobs/companies/acodis-ag/freelance-product-manager-ai-for-quality-regulatory-zurich-87414",
+      "tags": [
+        "Remote",
+        "Product Management"
+      ],
+      "category": "Operations",
+      "experience_level": "Mid",
+      "location_country": "Other / Unspecified",
+      "location_area": "Zürich",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Arbeitnow",
+      "title": "Remote SAP R2R Functional &#38; System Integration Lead",
+      "company": "PROSTAFF Schweiz GmbH",
+      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-sap-r2r-functional-38-system-integration-lead-zurich-472521",
+      "tags": [
+        "Remote",
+        "SAP/ERP Consulting",
+        "Development"
+      ],
+      "category": "Other",
+      "experience_level": "Senior",
+      "location_country": "Other / Unspecified",
+      "location_area": "Zürich",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
@@ -2227,414 +2309,148 @@
       "date_posted": "2026-11-29"
     },
     {
-      "source": "Arbeitnow",
-      "title": "Senior AI Engineer (Java / Spring Boot / Kafka)",
-      "company": "QuBit Consulting & Solutions AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031",
+      "source": "Jobicy",
+      "title": "Head of Demand Generation",
+      "company": "Tremendous",
+      "url": "https://jobicy.com/jobs/165021-head-of-demand-generation",
       "tags": [
-        "AI-Engineering & Adoption",
-        "Remote"
+        "Marketing & Sales",
+        "Full-Time"
       ],
-      "category": "Technology",
+      "category": "Marketing",
       "experience_level": "Senior",
-      "location_country": "Other / Unspecified",
-      "location_area": "Homeoffice",
+      "location_country": "United States",
+      "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-28"
+      "currency": "USD",
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Territory Manager (Roma)",
-      "company": "Halter",
-      "url": "https://jobicy.com/jobs/164889-territory-manager-roma-2",
+      "title": "Product Manager",
+      "company": "Instructure",
+      "url": "https://jobicy.com/jobs/165020-product-manager-17",
+      "tags": [
+        "Product & Operations",
+        "Full-Time"
+      ],
+      "category": "Operations",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Sales Executive - Marine",
+      "company": "Lightspeed DMS",
+      "url": "https://jobicy.com/jobs/165019-sales-executive-marine",
       "tags": [
         "Sales",
         "Full-Time"
       ],
       "category": "Sales",
       "experience_level": "Mid",
-      "location_country": "Australia",
+      "location_country": "United States",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
+      "currency": "USD",
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Senior People Business Partner",
-      "company": "Playson",
-      "url": "https://jobicy.com/jobs/164888-senior-people-business-partner-4",
-      "tags": [
-        "HR & Recruiting",
-        "Full-Time"
-      ],
-      "category": "Sales",
-      "experience_level": "Senior",
-      "location_country": "Europe",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Manual QA Engineer (Game Client)",
-      "company": "Playson",
-      "url": "https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3",
-      "tags": [
-        "QA & Testing",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Mid",
-      "location_country": "Europe",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Treasury Product Control Analyst",
-      "company": "Monzo",
-      "url": "https://jobicy.com/jobs/164886-senior-treasury-product-control-analyst",
-      "tags": [
-        "Finance & Accounting",
-        "Full-Time"
-      ],
-      "category": "Accounting & Finance",
-      "experience_level": "Senior",
-      "location_country": "United Kingdom",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "GBP",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Manager, Supplier Performance (Vulnerable Customers)",
-      "company": "Monzo",
-      "url": "https://jobicy.com/jobs/164885-senior-manager-supplier-performance-vulnerable-customers",
+      "title": "GTM Strategy & Ops Lead",
+      "company": "Tremendous",
+      "url": "https://jobicy.com/jobs/165018-gtm-strategy-ops-lead",
       "tags": [
         "Product & Operations",
         "Full-Time"
       ],
       "category": "Operations",
       "experience_level": "Senior",
-      "location_country": "United Kingdom",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "GBP",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Backend Engineer",
-      "company": "Monzo",
-      "url": "https://jobicy.com/jobs/164883-senior-backend-engineer-16",
-      "tags": [
-        "Software Engineering",
-        "Part-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "United Kingdom",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "GBP",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Customer Success Manager - EMEA",
-      "company": "AppSamurai",
-      "url": "https://jobicy.com/jobs/164882-customer-success-manager-emea-6",
-      "tags": [
-        "Customer Support & Success",
-        "Full-Time"
-      ],
-      "category": "Customer Support",
-      "experience_level": "Mid",
-      "location_country": "Poland",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Producer",
-      "company": "Scopely",
-      "url": "https://jobicy.com/jobs/164881-senior-producer",
-      "tags": [
-        "Project & Program Management",
-        "Full-Time"
-      ],
-      "category": "Other",
-      "experience_level": "Senior",
-      "location_country": "United Kingdom",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Manager, CCR Analytics",
-      "company": "Tala",
-      "url": "https://jobicy.com/jobs/164880-manager-ccr-analytics",
-      "tags": [
-        "Data Science & Analytics",
-        "Full-Time"
-      ],
-      "category": "Other",
-      "experience_level": "Mid",
-      "location_country": "Philippines",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Head of Compliance Advisory - Payments and Mobile, (12 month fixed term contract)",
-      "company": "Monzo",
-      "url": "https://jobicy.com/jobs/164879-head-of-compliance-advisory-payments-and-mobile-12-month-fixed-term-contract",
-      "tags": [
-        "Legal & Compliance",
-        "Full-Time"
-      ],
-      "category": "Other",
-      "experience_level": "Senior",
-      "location_country": "United Kingdom",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "GBP",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Credit Model Validation Manager",
-      "company": "Monzo",
-      "url": "https://jobicy.com/jobs/164878-credit-model-validation-manager-2",
-      "tags": [
-        "Finance & Accounting",
-        "Full-Time"
-      ],
-      "category": "Accounting & Finance",
-      "experience_level": "Mid",
-      "location_country": "United Kingdom",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "GBP",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Sterrennacht Catalan - Audio Transcription Generalist",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/164877-sterrennacht-catalan-audio-transcription-generalist",
-      "tags": [
-        "Admin & Virtual Assistance",
-        "Contract"
-      ],
-      "category": "Other",
-      "experience_level": "Mid",
-      "location_country": "Spain",
+      "location_country": "LATAM",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
       "currency": "USD",
-      "date_posted": "2026-11-29"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Sterrennacht Catalan - Audio Transcription Adjudicator",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/164876-sterrennacht-catalan-audio-transcription-adjudicator",
+      "title": "Sales Executive - Golf",
+      "company": "Lightspeed DMS",
+      "url": "https://jobicy.com/jobs/165016-sales-executive-golf",
       "tags": [
-        "QA & Testing",
-        "Contract"
-      ],
-      "category": "Technology",
-      "experience_level": "Mid",
-      "location_country": "Spain",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior German Patent Linguist",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/164875-senior-german-patent-linguist",
-      "tags": [
-        "Legal & Compliance",
-        "Full-Time"
-      ],
-      "category": "Other",
-      "experience_level": "Senior",
-      "location_country": "United Kingdom",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Romanian Linguist",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/164874-romanian-linguist",
-      "tags": [
-        "Content & Editorial",
-        "Full-Time"
-      ],
-      "category": "Writing & Content",
-      "experience_level": "Mid",
-      "location_country": "Romania",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Partner Lead Experience",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/164873-partner-lead-experience",
-      "tags": [
-        "HR & Recruiting",
+        "Sales",
         "Full-Time"
       ],
       "category": "Sales",
-      "experience_level": "Senior",
-      "location_country": "Mexico",
+      "experience_level": "Mid",
+      "location_country": "United States",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
+      "currency": "USD",
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "MSR Project - Chinese Culture Expert",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/164872-msr-project-chinese-culture-expert",
+      "title": "Principal Applied AI Engineer / Forward-Deployed Engineer",
+      "company": "Qualified Digital",
+      "url": "https://jobicy.com/jobs/165015-principal-applied-ai-engineer-forward-deployed-engineer",
       "tags": [
-        "QA & Testing",
-        "Contract"
+        "Software Engineering",
+        "Full-Time"
       ],
       "category": "Technology",
       "experience_level": "Senior",
-      "location_country": "Australia",
+      "location_country": "United States",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
-      "currency": "AUD",
-      "date_posted": "2026-11-29"
+      "currency": "USD",
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "English to Spanish Latin America Automotive Linguist",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/164871-english-to-spanish-latin-america-automotive-linguist",
+      "title": "Enterprise Account Executive - Platform Clients",
+      "company": "Tremendous",
+      "url": "https://jobicy.com/jobs/165014-enterprise-account-executive-platform-clients",
       "tags": [
-        "Content & Editorial",
-        "Contract"
+        "Sales",
+        "Full-Time"
       ],
-      "category": "Writing & Content",
+      "category": "Sales",
       "experience_level": "Mid",
       "location_country": "LATAM",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "English to Serbian (Cyrillic) Review Lead for UI, Marketing & Product Content",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/164870-english-to-serbian-cyrillic-review-lead-for-ui-marketing-product-content-2",
-      "tags": [
-        "QA & Testing",
-        "Contract"
-      ],
-      "category": "Marketing",
-      "experience_level": "Senior",
-      "location_country": "Vietnam",
-      "location_area": "Costa Rica",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Ads Quality Rater - Bulgarian (Bulgaria)",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/164869-ads-quality-rater-bulgarian-bulgaria-3",
-      "tags": [
-        "QA & Testing",
-        "Contract"
-      ],
-      "category": "Technology",
-      "experience_level": "Mid",
-      "location_country": "Bulgaria",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
       "currency": "USD",
-      "date_posted": "2026-11-29"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Sales Development Representative (SDR)",
-      "company": "DeleteMe",
-      "url": "https://jobicy.com/jobs/164868-sales-development-representative-sdr-4",
+      "title": "Builder, Instructure Foundry",
+      "company": "Instructure",
+      "url": "https://jobicy.com/jobs/165013-builder-instructure-foundry-2",
       "tags": [
-        "Sales",
+        "Software Engineering",
         "Full-Time"
       ],
-      "category": "Sales",
+      "category": "Technology",
       "experience_level": "Mid",
       "location_country": "United States",
       "location_area": "Not specified",
@@ -2642,15 +2458,72 @@
       "salary_min": null,
       "salary_max": null,
       "currency": "USD",
-      "date_posted": "2026-11-29"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Medical Science Liaison",
-      "company": "Veracyte",
-      "url": "https://jobicy.com/jobs/164867-medical-science-liaison-2",
+      "title": "Solutions Engineer, Cyber Security",
+      "company": "DeleteMe",
+      "url": "https://jobicy.com/jobs/165011-solutions-engineer-cyber-security-2",
       "tags": [
-        "Healthcare & Medical",
+        "Cybersecurity",
+        "Full-Time"
+      ],
+      "category": "Technology",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Project Manager",
+      "company": "Lightspeed DMS",
+      "url": "https://jobicy.com/jobs/165010-project-manager-12",
+      "tags": [
+        "Project & Program Management",
+        "Full-Time"
+      ],
+      "category": "Operations",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Lead/Principal/Staff Product Manager, Corporate Internal Audit",
+      "company": "Fieldguide",
+      "url": "https://jobicy.com/jobs/165009-lead-principal-staff-product-manager-corporate-internal-audit",
+      "tags": [
+        "Product & Operations",
+        "Full-Time"
+      ],
+      "category": "Accounting & Finance",
+      "experience_level": "Senior",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Implementation Manager, Financial Services",
+      "company": "AlphaSense",
+      "url": "https://jobicy.com/jobs/165008-implementation-manager-financial-services",
+      "tags": [
+        "Project & Program Management",
         "Full-Time"
       ],
       "category": "Other",
@@ -2661,70 +2534,13 @@
       "salary_min": null,
       "salary_max": null,
       "currency": "USD",
-      "date_posted": "2026-11-29"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Staff AI Engineer",
-      "company": "Nextiva",
-      "url": "https://jobicy.com/jobs/164866-staff-ai-engineer-3",
-      "tags": [
-        "Software Engineering",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Associate Director - FP&A Industrial: Manufacturing & Distribution - Private Equity Advisory",
-      "company": "CrossCountry Consulting",
-      "url": "https://jobicy.com/jobs/164865-associate-director-fp-a-industrial-manufacturing-distribution-private-equity-advisory",
-      "tags": [
-        "Finance & Accounting",
-        "Full-Time"
-      ],
-      "category": "Accounting & Finance",
-      "experience_level": "Senior",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Accounts Payable/Receivable Associate",
-      "company": "Standard Bots",
-      "url": "https://jobicy.com/jobs/164864-accounts-payable-receivable-associate",
-      "tags": [
-        "Finance & Accounting",
-        "Full-Time"
-      ],
-      "category": "Accounting & Finance",
-      "experience_level": "Mid",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Territory Manager (North East Saskatchewan)",
+      "title": "Territory Manager (South East Saskatchewan)",
       "company": "Halter",
-      "url": "https://jobicy.com/jobs/164863-territory-manager-north-east-saskatchewan",
+      "url": "https://jobicy.com/jobs/165007-territory-manager-south-east-saskatchewan",
       "tags": [
         "Sales",
         "Full-Time"
@@ -2737,70 +2553,13 @@
       "salary_min": null,
       "salary_max": null,
       "currency": "CAD",
-      "date_posted": "2026-11-29"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Product Manager, Consumer",
-      "company": "DeleteMe",
-      "url": "https://jobicy.com/jobs/164862-product-manager-consumer",
-      "tags": [
-        "Product & Operations",
-        "Full-Time"
-      ],
-      "category": "Operations",
-      "experience_level": "Mid",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Business Intelligence Data Architect",
-      "company": "Contentstack",
-      "url": "https://jobicy.com/jobs/164861-business-intelligence-data-architect-2",
-      "tags": [
-        "Data Science & Analytics",
-        "Full-Time"
-      ],
-      "category": "Other",
-      "experience_level": "Senior",
-      "location_country": "Portugal",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Manager Software Test Automation",
-      "company": "Veracyte",
-      "url": "https://jobicy.com/jobs/164860-manager-software-test-automation-2",
-      "tags": [
-        "QA & Testing",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Mid",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "CX Specialist, Mid-Market Accounts",
-      "company": "Nextiva",
-      "url": "https://jobicy.com/jobs/164859-cx-specialist-mid-market-accounts",
+      "title": "Account Executive I, NAIA/2-Year (North America)",
+      "company": "Teamworks",
+      "url": "https://jobicy.com/jobs/165005-account-executive-i-naia-2-year-north-america",
       "tags": [
         "Sales",
         "Full-Time"
@@ -2813,206 +2572,130 @@
       "salary_min": null,
       "salary_max": null,
       "currency": "USD",
-      "date_posted": "2026-11-29"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "LLM Engineer — Post-Training (Remote - UK)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164858-llm-engineer-post-training-remote-uk",
+      "title": "Mid-Market Account Executive",
+      "company": "Fieldguide",
+      "url": "https://jobicy.com/jobs/165004-mid-market-account-executive-14",
       "tags": [
-        "Software Engineering",
-        "Contract"
-      ],
-      "category": "Technology",
-      "experience_level": "Mid",
-      "location_country": "United Kingdom",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Affiliate Manager (Remote - Turkey)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164857-affiliate-manager-remote-turkey",
-      "tags": [
-        "Business Development",
-        "Contract"
+        "Sales",
+        "Full-Time"
       ],
       "category": "Sales",
       "experience_level": "Mid",
-      "location_country": "Other / Unspecified",
-      "location_area": "Türkiye",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Affiliate Manager (Remote - Bulgaria)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164856-affiliate-manager-remote-bulgaria",
-      "tags": [
-        "Marketing & Sales",
-        "Contract"
-      ],
-      "category": "Marketing",
-      "experience_level": "Mid",
-      "location_country": "Bulgaria",
+      "location_country": "United States",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
+      "currency": "USD",
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Performance Marketer (Remote - Spain)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164855-performance-marketer-remote-spain",
+      "title": "Enterprise Account Executive, Corporate Global Sales",
+      "company": "AlphaSense",
+      "url": "https://jobicy.com/jobs/165003-enterprise-account-executive-corporate-global-sales",
       "tags": [
-        "Marketing & Sales",
+        "Sales",
         "Full-Time"
-      ],
-      "category": "Marketing",
-      "experience_level": "Mid",
-      "location_country": "Spain",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Affiliate Manager (Remote - Lithuania)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164854-affiliate-manager-remote-lithuania",
-      "tags": [
-        "Business Development",
-        "Contract"
       ],
       "category": "Sales",
       "experience_level": "Mid",
-      "location_country": "Other / Unspecified",
-      "location_area": "Lithuania",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Site Reliability Engineer in Hardware Infrastructure",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/164853-site-reliability-engineer-in-hardware-infrastructure-2",
-      "tags": [
-        "DevOps & Infrastructure",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Mid",
-      "location_country": "Europe",
+      "location_country": "United States",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
       "currency": null,
-      "date_posted": "2026-11-29"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Affiliate Manager (Remote - UAE)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164852-affiliate-manager-remote-uae",
+      "title": "Territory Manager (Central South Saskatchewan)",
+      "company": "Halter",
+      "url": "https://jobicy.com/jobs/165002-territory-manager-central-south-saskatchewan",
       "tags": [
-        "Business Development",
+        "Sales",
         "Full-Time"
       ],
       "category": "Sales",
       "experience_level": "Mid",
-      "location_country": "UAE",
+      "location_country": "Canada",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
+      "currency": "CAD",
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Senior Technical Program Manager - New Data Center Launches",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/164851-senior-technical-program-manager-new-data-center-launches-2",
+      "title": "Product Success Manager II (Teamworks Football, Professional, North America)",
+      "company": "Teamworks",
+      "url": "https://jobicy.com/jobs/165000-product-success-manager-ii-teamworks-football-professional-north-america",
       "tags": [
-        "Project & Program Management",
+        "Customer Support & Success",
         "Full-Time"
       ],
-      "category": "Operations",
-      "experience_level": "Senior",
-      "location_country": "Europe",
+      "category": "Customer Support",
+      "experience_level": "Mid",
+      "location_country": "United States",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
+      "currency": "USD",
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Affiliate Manager (Remote - Serbia)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164850-affiliate-manager-remote-serbia",
+      "title": "Customer Success Engineer, Advisory",
+      "company": "Fieldguide",
+      "url": "https://jobicy.com/jobs/164999-customer-success-engineer-advisory",
       "tags": [
-        "Business Development",
+        "Customer Support & Success",
+        "Full-Time"
+      ],
+      "category": "Customer Support",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Enterprise Account Executive, Corporate",
+      "company": "AlphaSense",
+      "url": "https://jobicy.com/jobs/164998-enterprise-account-executive-corporate-2",
+      "tags": [
+        "Sales",
         "Full-Time"
       ],
       "category": "Sales",
       "experience_level": "Mid",
-      "location_country": "Other / Unspecified",
-      "location_area": "Serbia",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Technical Product Manager - Inference Platform",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/164849-senior-technical-product-manager-inference-platform",
-      "tags": [
-        "Product & Operations",
-        "Full-Time"
-      ],
-      "category": "Operations",
-      "experience_level": "Senior",
-      "location_country": "Europe",
+      "location_country": "United States",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
+      "currency": "USD",
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Affiliate Manager (Remote - Poland)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164848-affiliate-manager-remote-poland",
+      "title": "Mid-Market Account Manager (German Speaking)",
+      "company": "Vonage",
+      "url": "https://jobicy.com/jobs/164997-mid-market-account-manager-german-speaking",
       "tags": [
-        "Business Development",
-        "Contract"
+        "Sales",
+        "Full-Time"
       ],
       "category": "Sales",
       "experience_level": "Mid",
@@ -3021,342 +2704,19 @@
       "remote": true,
       "salary_min": null,
       "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Technical Product Manager - AI Compute Platform",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/164847-senior-technical-product-manager-ai-compute-platform-2",
-      "tags": [
-        "Product & Operations",
-        "Full-Time"
-      ],
-      "category": "Operations",
-      "experience_level": "Senior",
-      "location_country": "Europe",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
       "currency": null,
-      "date_posted": "2026-11-29"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "LLM Engineer — Post-Training (Remote - Netherlands)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164846-llm-engineer-post-training-remote-netherlands",
-      "tags": [
-        "Software Engineering",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Mid",
-      "location_country": "Portugal",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Systems HPC Engineer",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/164845-senior-systems-hpc-engineer-2",
+      "title": "TechOps Platform Specialist",
+      "company": "Monzo",
+      "url": "https://jobicy.com/jobs/164996-techops-platform-specialist",
       "tags": [
         "DevOps & Infrastructure",
         "Full-Time"
       ],
       "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "Europe",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "LLM Engineer — Post-Training (Remote - Poland)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164844-llm-engineer-post-training-remote-poland",
-      "tags": [
-        "Software Engineering",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Mid",
-      "location_country": "Portugal",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior System Engineer (CloudGate)",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/164843-senior-system-engineer-cloudgate-2",
-      "tags": [
-        "Software Engineering",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "Europe",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "LLM Engineer — Post-Training (Remote - Germany)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164842-llm-engineer-post-training-remote-germany",
-      "tags": [
-        "Software Engineering",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Mid",
-      "location_country": "Portugal",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Software Engineer (YDB Team)",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/164841-senior-software-engineer-ydb-team-2",
-      "tags": [
-        "Software Engineering",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "Europe",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "LLM Engineer — Post-Training (Remote - France)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164840-llm-engineer-post-training-remote-france",
-      "tags": [
-        "Software Engineering",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Mid",
-      "location_country": "Portugal",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Software Engineer (Agentic Search) – Web Rendering (Chromium)",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/164839-senior-software-engineer-agentic-search-web-rendering-chromium-2",
-      "tags": [
-        "Software Engineering",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "Europe",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "LLM Engineer — Post-Training (Remote - Italy)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164838-llm-engineer-post-training-remote-italy",
-      "tags": [
-        "Software Engineering",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Mid",
-      "location_country": "Portugal",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/164837-senior-site-reliability-engineer-token-factory-inference-platform-2",
-      "tags": [
-        "DevOps & Infrastructure",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "Europe",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "LLM Engineer — Post-Training (Remote - Portugal)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164835-llm-engineer-post-training-remote-portugal",
-      "tags": [
-        "Software Engineering",
-        "Contract"
-      ],
-      "category": "Technology",
-      "experience_level": "Mid",
-      "location_country": "Spain",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Site Reliability Engineer (SRE, Compute Node Team)",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/164834-senior-site-reliability-engineer-sre-compute-node-team-2",
-      "tags": [
-        "DevOps & Infrastructure",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "Europe",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Software Engineer, Security Assurance | Germany | Remote",
-      "company": "Grafana Labs",
-      "url": "https://jobicy.com/jobs/164833-senior-software-engineer-security-assurance-germany-remote-2",
-      "tags": [
-        "Cybersecurity",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "United Kingdom",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Engineering Manager (BR based only)",
-      "company": "Double",
-      "url": "https://jobicy.com/jobs/164832-engineering-manager-br-based-only",
-      "tags": [
-        "Software Engineering",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Mid",
-      "location_country": "Brazil",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "LLM Engineer — Post-Training (Remote - Spain)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164831-llm-engineer-post-training-remote-spain",
-      "tags": [
-        "Software Engineering",
-        "Contract"
-      ],
-      "category": "Technology",
-      "experience_level": "Mid",
-      "location_country": "Spain",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Site Reliability Engineer (SRE)",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/164830-senior-site-reliability-engineer-sre-2",
-      "tags": [
-        "DevOps & Infrastructure",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "Europe",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Commercial Solutions Engineer | UK | Remote",
-      "company": "Grafana Labs",
-      "url": "https://jobicy.com/jobs/164828-commercial-solutions-engineer-uk-remote",
-      "tags": [
-        "Sales",
-        "Full-Time"
-      ],
-      "category": "Sales",
       "experience_level": "Mid",
       "location_country": "United Kingdom",
       "location_area": "Not specified",
@@ -3364,756 +2724,72 @@
       "salary_min": null,
       "salary_max": null,
       "currency": "GBP",
-      "date_posted": "2026-11-29"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Senior Revenue Ops",
-      "company": "Alan",
-      "url": "https://jobicy.com/jobs/164827-senior-revenue-ops-2",
+      "title": "Credit Analyst",
+      "company": "Monzo",
+      "url": "https://jobicy.com/jobs/164995-credit-analyst",
       "tags": [
-        "Product & Operations",
+        "Finance & Accounting",
         "Full-Time"
       ],
-      "category": "Operations",
-      "experience_level": "Senior",
-      "location_country": "Spain",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Affiliate Manager (Remote - Greece)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164826-affiliate-manager-remote-greece",
-      "tags": [
-        "Business Development",
-        "Full-Time"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "Greece",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Executive Assistant - C-suite",
-      "company": "Rithum",
-      "url": "https://jobicy.com/jobs/164825-executive-assistant-c-suite",
-      "tags": [
-        "Admin & Virtual Assistance",
-        "Full-Time"
-      ],
-      "category": "Other",
-      "experience_level": "Mid",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Director, Client Support and Enablement",
-      "company": "Vantage",
-      "url": "https://jobicy.com/jobs/164824-director-client-support-and-enablement",
-      "tags": [
-        "Technical Support",
-        "Full-Time"
-      ],
-      "category": "Other",
-      "experience_level": "Senior",
-      "location_country": "Canada",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "CAD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Affiliate Manager (Remote - UK)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164823-affiliate-manager-remote-uk",
-      "tags": [
-        "Marketing & Sales",
-        "Contract"
-      ],
-      "category": "Marketing",
+      "category": "Accounting & Finance",
       "experience_level": "Mid",
       "location_country": "United Kingdom",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
+      "currency": "GBP",
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Director, Field Marketing",
-      "company": "Rithum",
-      "url": "https://jobicy.com/jobs/164822-director-field-marketing",
-      "tags": [
-        "Marketing & Sales",
-        "Full-Time"
-      ],
-      "category": "Marketing",
-      "experience_level": "Senior",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Staff Software Engineer, AI Automation and Workflows",
-      "company": "AppOmni",
-      "url": "https://jobicy.com/jobs/164821-staff-software-engineer-ai-automation-and-workflows",
-      "tags": [
-        "Software Engineering",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Vice President of Engineering",
-      "company": "Vantage",
-      "url": "https://jobicy.com/jobs/164820-vice-president-of-engineering",
-      "tags": [
-        "Software Engineering",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "Canada",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "CAD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Solutions Consultant",
-      "company": "Legion",
-      "url": "https://jobicy.com/jobs/164819-senior-solutions-consultant-5",
+      "title": "Account Executive, Hunter (Central Eastern Europe)",
+      "company": "Stripe",
+      "url": "https://jobicy.com/jobs/164994-account-executive-hunter-central-eastern-europe-3",
       "tags": [
         "Sales",
         "Full-Time"
       ],
       "category": "Sales",
-      "experience_level": "Senior",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Registered Dietitian",
-      "company": "Future PLC",
-      "url": "https://jobicy.com/jobs/164817-registered-dietitian",
-      "tags": [
-        "Healthcare & Medical",
-        "Contract"
-      ],
-      "category": "Other",
-      "experience_level": "Mid",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Enterprise Account Executive",
-      "company": "Doxel",
-      "url": "https://jobicy.com/jobs/164816-enterprise-account-executive-43",
-      "tags": [
-        "Sales",
-        "Full-Time"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Finance Director, R&D",
-      "company": "Juniper Square",
-      "url": "https://jobicy.com/jobs/164815-finance-director-r-d",
-      "tags": [
-        "Finance & Accounting",
-        "Full-Time"
-      ],
-      "category": "Accounting & Finance",
-      "experience_level": "Senior",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Enterprise Sales Development Representative",
-      "company": "PeakMetrics",
-      "url": "https://jobicy.com/jobs/164814-enterprise-sales-development-representative-3",
-      "tags": [
-        "Sales",
-        "Full-Time"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Finance Functional Lead, Oracle Fusion Cloud",
-      "company": "Natera",
-      "url": "https://jobicy.com/jobs/164813-finance-functional-lead-oracle-fusion-cloud-2",
-      "tags": [
-        "Finance & Accounting",
-        "Full-Time"
-      ],
-      "category": "Accounting & Finance",
-      "experience_level": "Senior",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Account Manager",
-      "company": "Vantage",
-      "url": "https://jobicy.com/jobs/164811-account-manager-20",
-      "tags": [
-        "Customer Support & Success",
-        "Full-Time"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "Canada",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "CAD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Associate Product Manager",
-      "company": "Solace",
-      "url": "https://jobicy.com/jobs/164810-senior-associate-product-manager",
-      "tags": [
-        "Product & Operations",
-        "Full-Time"
-      ],
-      "category": "Operations",
-      "experience_level": "Senior",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Account Executive (Enterprise)",
-      "company": "PeakMetrics",
-      "url": "https://jobicy.com/jobs/164808-account-executive-enterprise-6",
-      "tags": [
-        "Sales",
-        "Full-Time"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Bioinformatics Scientist (Oncology Product Development)",
-      "company": "Natera",
-      "url": "https://jobicy.com/jobs/164807-bioinformatics-scientist-oncology-product-development",
-      "tags": [
-        "Data Science & Analytics",
-        "Full-Time"
-      ],
-      "category": "Other",
-      "experience_level": "Mid",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Customer Success Manager",
-      "company": "Vantage",
-      "url": "https://jobicy.com/jobs/164805-customer-success-manager-68",
-      "tags": [
-        "Technical Support",
-        "Full-Time"
-      ],
-      "category": "Customer Support",
-      "experience_level": "Mid",
-      "location_country": "Canada",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "CAD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Product Manager",
-      "company": "Solace",
-      "url": "https://jobicy.com/jobs/164804-product-manager-16",
-      "tags": [
-        "Product & Operations",
-        "Full-Time"
-      ],
-      "category": "Operations",
-      "experience_level": "Mid",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Associate, Fund Administration (Intern)",
-      "company": "Juniper Square",
-      "url": "https://jobicy.com/jobs/164803-associate-fund-administration-intern",
-      "tags": [
-        "Finance & Accounting",
-        "Internship"
-      ],
-      "category": "Accounting & Finance",
-      "experience_level": "Entry",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Principal Product Security Engineer",
-      "company": "Cribl",
-      "url": "https://jobicy.com/jobs/164802-principal-product-security-engineer-2",
-      "tags": [
-        "Cybersecurity",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Sr. Security Operations Manager",
-      "company": "Carrot",
-      "url": "https://jobicy.com/jobs/164801-sr-security-operations-manager",
-      "tags": [
-        "Cybersecurity",
-        "Full-Time"
-      ],
-      "category": "Operations",
-      "experience_level": "Senior",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Actuarial Manager",
-      "company": "Lemonade",
-      "url": "https://jobicy.com/jobs/164799-actuarial-manager-2",
-      "tags": [
-        "Finance & Accounting",
-        "Full-Time"
-      ],
-      "category": "Accounting & Finance",
-      "experience_level": "Mid",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Partner Business Manager, Midwest",
-      "company": "Cribl",
-      "url": "https://jobicy.com/jobs/164798-partner-business-manager-midwest",
-      "tags": [
-        "Business Development",
-        "Full-Time"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "SIU Investigator, Auto Claims",
-      "company": "Lemonade",
-      "url": "https://jobicy.com/jobs/164795-siu-investigator-auto-claims-2",
-      "tags": [
-        "Legal & Compliance",
-        "Full-Time"
-      ],
-      "category": "Other",
-      "experience_level": "Mid",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Digital Onboarding Specialist I - Lisbon / Madrid",
-      "company": "Pleo",
-      "url": "https://jobicy.com/jobs/164793-digital-onboarding-specialist-i-lisbon-madrid-2",
-      "tags": [
-        "Customer Support & Success",
-        "Full-Time"
-      ],
-      "category": "Customer Support",
-      "experience_level": "Mid",
-      "location_country": "Spain",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Director, Product Management (Security)",
-      "company": "Cribl",
-      "url": "https://jobicy.com/jobs/164792-director-product-management-security-2",
-      "tags": [
-        "Product & Operations",
-        "Full-Time"
-      ],
-      "category": "Operations",
-      "experience_level": "Senior",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Corporate Counsel, Commercial",
-      "company": "Carrot",
-      "url": "https://jobicy.com/jobs/164790-corporate-counsel-commercial",
-      "tags": [
-        "Legal & Compliance",
-        "Full-Time"
-      ],
-      "category": "Other",
-      "experience_level": "Mid",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Sr. Compliance Analyst",
-      "company": "Lemonade",
-      "url": "https://jobicy.com/jobs/164789-sr-compliance-analyst-2",
-      "tags": [
-        "Legal & Compliance",
-        "Full-Time"
-      ],
-      "category": "Other",
-      "experience_level": "Senior",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Regional Sales Manager - LATAM",
-      "company": "Echodyne",
-      "url": "https://jobicy.com/jobs/164788-regional-sales-manager-latam",
-      "tags": [
-        "Sales",
-        "Full-Time"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "United States",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "USD",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Event Coordinator - Magdeburg",
-      "company": "Fever",
-      "url": "https://jobicy.com/jobs/164787-event-coordinator-magdeburg",
-      "tags": [
-        "Product & Operations",
-        "Part-Time"
-      ],
-      "category": "Operations",
-      "experience_level": "Mid",
-      "location_country": "Germany",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior Site Reliability Engineer (DevTools)",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/164785-senior-site-reliability-engineer-devtools-2",
-      "tags": [
-        "DevOps & Infrastructure",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "Europe",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Affiliate Manager (Remote - France)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164784-affiliate-manager-remote-france",
-      "tags": [
-        "Business Development",
-        "Contract"
-      ],
-      "category": "Sales",
-      "experience_level": "Mid",
-      "location_country": "France",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Event Coordinator - Karlsruhe",
-      "company": "Fever",
-      "url": "https://jobicy.com/jobs/164783-event-coordinator-karlsruhe",
-      "tags": [
-        "Project & Program Management",
-        "Part-Time"
-      ],
-      "category": "Other",
-      "experience_level": "Mid",
-      "location_country": "Germany",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Staff DevOps Engineer, AI Security",
-      "company": "Zscaler",
-      "url": "https://jobicy.com/jobs/164781-staff-devops-engineer-ai-security",
-      "tags": [
-        "DevOps & Infrastructure",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "Netherlands",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Senior ML Engineer (Agentic Search)",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/164780-senior-ml-engineer-agentic-search-2",
-      "tags": [
-        "Data Science & Analytics",
-        "Full-Time"
-      ],
-      "category": "Technology",
-      "experience_level": "Senior",
-      "location_country": "Europe",
-      "location_area": "Not specified",
-      "remote": true,
-      "salary_min": null,
-      "salary_max": null,
-      "currency": null,
-      "date_posted": "2026-11-29"
-    },
-    {
-      "source": "Jobicy",
-      "title": "Affiliate Manager (Remote - Romania)",
-      "company": "EverAI",
-      "url": "https://jobicy.com/jobs/164779-affiliate-manager-remote-romania",
-      "tags": [
-        "Marketing & Sales",
-        "Full-Time"
-      ],
-      "category": "Marketing",
       "experience_level": "Mid",
       "location_country": "Romania",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
-      "currency": "EUR",
-      "date_posted": "2026-11-29"
+      "currency": null,
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Event Coordinator - Hannover",
-      "company": "Fever",
-      "url": "https://jobicy.com/jobs/164778-event-coordinator-hannover",
+      "title": "VP of operations",
+      "company": "Airtm",
+      "url": "https://jobicy.com/jobs/164992-vp-of-operations",
       "tags": [
         "Product & Operations",
-        "Part-Time"
+        "Full-Time"
       ],
       "category": "Operations",
-      "experience_level": "Mid",
-      "location_country": "Germany",
+      "experience_level": "Senior",
+      "location_country": "Argentina",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
       "currency": null,
-      "date_posted": "2026-11-29"
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Sales Account Executive",
-      "company": "Zscaler",
-      "url": "https://jobicy.com/jobs/164776-sales-account-executive-3",
+      "title": "Account Manager - Nordics",
+      "company": "Elevenlabs",
+      "url": "https://jobicy.com/jobs/164991-account-manager-nordics-2",
       "tags": [
-        "Sales",
+        "Customer Support & Success",
         "Full-Time"
       ],
       "category": "Sales",
@@ -4123,27 +2799,1414 @@
       "remote": true,
       "salary_min": null,
       "salary_max": null,
-      "currency": "SEK",
-      "date_posted": "2026-11-29"
+      "currency": null,
+      "date_posted": "2026-11-30"
     },
     {
       "source": "Jobicy",
-      "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/164775-senior-machine-learning-engineer-llm-inference-optimization-2",
+      "title": "Senior Security Engineer",
+      "company": "Airtm",
+      "url": "https://jobicy.com/jobs/164988-senior-security-engineer-6",
+      "tags": [
+        "Cybersecurity",
+        "Full-Time"
+      ],
+      "category": "Technology",
+      "experience_level": "Senior",
+      "location_country": "LATAM",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Temporary - B2B Transaction Review Specialist",
+      "company": "CookUnity",
+      "url": "https://jobicy.com/jobs/164986-temporary-b2b-transaction-review-specialist",
+      "tags": [
+        "QA & Testing",
+        "Contract"
+      ],
+      "category": "Technology",
+      "experience_level": "Mid",
+      "location_country": "LATAM",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Solutions Architect (Pre-sales) - Kansai Region",
+      "company": "Databricks",
+      "url": "https://jobicy.com/jobs/164985-solutions-architect-pre-sales-kansai-region",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Senior",
+      "location_country": "Japan",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "B2B Customer Onboarding & Success Specialist",
+      "company": "CookUnity",
+      "url": "https://jobicy.com/jobs/164984-b2b-customer-onboarding-success-specialist",
+      "tags": [
+        "Customer Support & Success",
+        "Full-Time"
+      ],
+      "category": "Customer Support",
+      "experience_level": "Mid",
+      "location_country": "LATAM",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "WebApp Offensive Security Software Engineer",
+      "company": "Horizon3.ai",
+      "url": "https://jobicy.com/jobs/164982-webapp-offensive-security-software-engineer",
+      "tags": [
+        "Cybersecurity",
+        "Full-Time"
+      ],
+      "category": "Technology",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Enterprise Account Executive, Chicago",
+      "company": "Horizon3.ai",
+      "url": "https://jobicy.com/jobs/164979-enterprise-account-executive-chicago-3",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Coding Consultant Outpatient - Interventional Radiology - Sign On Bonus PRN $1500 & FT $3000",
+      "company": "Datavant",
+      "url": "https://jobicy.com/jobs/164978-coding-consultant-outpatient-interventional-radiology-sign-on-bonus-prn-1500-ft-3000",
+      "tags": [
+        "Healthcare & Medical",
+        "Full-Time"
+      ],
+      "category": "Other",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Regional Sales Manager (South Central)",
+      "company": "Standard Bots",
+      "url": "https://jobicy.com/jobs/164976-regional-sales-manager-south-central",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Senior Research Staff, Adversarial Intelligence",
+      "company": "Horizon3.ai",
+      "url": "https://jobicy.com/jobs/164975-senior-research-staff-adversarial-intelligence",
+      "tags": [
+        "Cybersecurity",
+        "Full-Time"
+      ],
+      "category": "Technology",
+      "experience_level": "Senior",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Client Partner, Ecosystem",
+      "company": "Datavant",
+      "url": "https://jobicy.com/jobs/164974-client-partner-ecosystem-2",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Home Health Quality Assurance RN | Remote",
+      "company": "Adaptive Home Health",
+      "url": "https://jobicy.com/jobs/164973-home-health-quality-assurance-rn-remote",
+      "tags": [
+        "Healthcare & Medical",
+        "Full-Time"
+      ],
+      "category": "Other",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Regional Sales Manager (Northeast)",
+      "company": "Standard Bots",
+      "url": "https://jobicy.com/jobs/164972-regional-sales-manager-northeast",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Commercial Sales Engineer",
+      "company": "Horizon3.ai",
+      "url": "https://jobicy.com/jobs/164971-commercial-sales-engineer-2",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Project Manager",
+      "company": "Enable",
+      "url": "https://jobicy.com/jobs/164970-project-manager-11",
+      "tags": [
+        "Project & Program Management",
+        "Full-Time"
+      ],
+      "category": "Operations",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Partner Sales Engineer (France)",
+      "company": "Ping Identity",
+      "url": "https://jobicy.com/jobs/164969-partner-sales-engineer-france",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "France",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Medical Marketing Manager",
+      "company": "Bobbie",
+      "url": "https://jobicy.com/jobs/164968-medical-marketing-manager",
+      "tags": [
+        "Marketing & Sales",
+        "Full-Time"
+      ],
+      "category": "Marketing",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Head of Account Management",
+      "company": "Pylon",
+      "url": "https://jobicy.com/jobs/164966-head-of-account-management",
+      "tags": [
+        "Customer Support & Success",
+        "Full-Time"
+      ],
+      "category": "Customer Support",
+      "experience_level": "Senior",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Care Coach (Part-Time)",
+      "company": "Charlie Health",
+      "url": "https://jobicy.com/jobs/164965-care-coach-part-time",
+      "tags": [
+        "Healthcare & Medical",
+        "Part-Time"
+      ],
+      "category": "Other",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "GTM Solutions Management Director",
+      "company": "Ping Identity",
+      "url": "https://jobicy.com/jobs/164964-gtm-solutions-management-director",
+      "tags": [
+        "Project & Program Management",
+        "Full-Time"
+      ],
+      "category": "Other",
+      "experience_level": "Senior",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Director of Sales, Mass",
+      "company": "Bobbie",
+      "url": "https://jobicy.com/jobs/164963-director-of-sales-mass",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Senior",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Technical Oversight - Closing and Funding",
+      "company": "Pylon",
+      "url": "https://jobicy.com/jobs/164961-technical-oversight-closing-and-funding",
+      "tags": [
+        "Product & Operations",
+        "Full-Time"
+      ],
+      "category": "Operations",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Admissions Coordinator - Spanish Speaking",
+      "company": "Charlie Health",
+      "url": "https://jobicy.com/jobs/164960-admissions-coordinator-spanish-speaking",
+      "tags": [
+        "Healthcare & Medical",
+        "Full-Time"
+      ],
+      "category": "Other",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Enterprise Account Executive",
+      "company": "Ping Identity",
+      "url": "https://jobicy.com/jobs/164959-enterprise-account-executive-44",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Senior Engagement Manager",
+      "company": "Aviatrix",
+      "url": "https://jobicy.com/jobs/164958-senior-engagement-manager-2",
+      "tags": [
+        "Project & Program Management",
+        "Full-Time"
+      ],
+      "category": "Other",
+      "experience_level": "Senior",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Social & Content Manager",
+      "company": "Binance",
+      "url": "https://jobicy.com/jobs/164957-social-content-manager",
+      "tags": [
+        "Marketing & Sales",
+        "Full-Time"
+      ],
+      "category": "Marketing",
+      "experience_level": "Mid",
+      "location_country": "Philippines",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Senior Internal Auditor – ANZ",
+      "company": "Binance",
+      "url": "https://jobicy.com/jobs/164955-senior-internal-auditor-anz",
+      "tags": [
+        "Legal & Compliance",
+        "Full-Time"
+      ],
+      "category": "Accounting & Finance",
+      "experience_level": "Senior",
+      "location_country": "New Zealand",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "UI Artist",
+      "company": "Moon Active",
+      "url": "https://jobicy.com/jobs/164949-ui-artist-2",
+      "tags": [
+        "Web, UI & UX Design",
+        "Full-Time"
+      ],
+      "category": "Design",
+      "experience_level": "Mid",
+      "location_country": "Spain",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/164948-project-sceptrum-multilingual-ai-coding-evaluation-specialist-korean",
+      "tags": [
+        "Content & Editorial",
+        "Contract"
+      ],
+      "category": "Writing & Content",
+      "experience_level": "Mid",
+      "location_country": "South Korea",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/164947-project-sceptrum-multilingual-ai-coding-evaluation-specialist-japanese",
+      "tags": [
+        "Content & Editorial",
+        "Contract"
+      ],
+      "category": "Writing & Content",
+      "experience_level": "Mid",
+      "location_country": "Japan",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - German",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/164946-project-sceptrum-multilingual-ai-coding-evaluation-specialist-german",
+      "tags": [
+        "Content & Editorial",
+        "Contract"
+      ],
+      "category": "Writing & Content",
+      "experience_level": "Mid",
+      "location_country": "Germany",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/164945-project-sceptrum-multilingual-ai-coding-evaluation-specialist-french",
+      "tags": [
+        "Content & Editorial",
+        "Contract"
+      ],
+      "category": "Writing & Content",
+      "experience_level": "Mid",
+      "location_country": "France",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Actuary, UK",
+      "company": "Lemonade",
+      "url": "https://jobicy.com/jobs/164944-actuary-uk-4",
+      "tags": [
+        "Finance & Accounting",
+        "Full-Time"
+      ],
+      "category": "Accounting & Finance",
+      "experience_level": "Mid",
+      "location_country": "United Kingdom",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Actuarial Associate, UK",
+      "company": "Lemonade",
+      "url": "https://jobicy.com/jobs/164943-actuarial-associate-uk-5",
+      "tags": [
+        "Finance & Accounting",
+        "Full-Time"
+      ],
+      "category": "Accounting & Finance",
+      "experience_level": "Mid",
+      "location_country": "United Kingdom",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Technical Support Engineer",
+      "company": "Cribl",
+      "url": "https://jobicy.com/jobs/164942-technical-support-engineer-9",
+      "tags": [
+        "Technical Support",
+        "Full-Time"
+      ],
+      "category": "Technology",
+      "experience_level": "Mid",
+      "location_country": "United Kingdom",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "GBP",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "New Business Case Management Specialist - Mandarin Speaking",
+      "company": "National Life Insurance Company",
+      "url": "https://jobicy.com/jobs/164941-new-business-case-management-specialist-mandarin-speaking",
+      "tags": [
+        "Customer Support & Success",
+        "Full-Time"
+      ],
+      "category": "Customer Support",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Project Manager",
+      "company": "GridUnity",
+      "url": "https://jobicy.com/jobs/164939-project-manager-10",
+      "tags": [
+        "Project & Program Management",
+        "Full-Time"
+      ],
+      "category": "Operations",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Regional Sales Manager (Bay Area)",
+      "company": "Okta",
+      "url": "https://jobicy.com/jobs/164938-regional-sales-manager-bay-area",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Lead Bioinformatics & Machine Learning Scientist",
+      "company": "Natera",
+      "url": "https://jobicy.com/jobs/164937-lead-bioinformatics-machine-learning-scientist",
+      "tags": [
+        "Data Science & Analytics",
+        "Full-Time"
+      ],
+      "category": "Technology",
+      "experience_level": "Senior",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Manager, Service Operations",
+      "company": "Palmetto Clean Technology",
+      "url": "https://jobicy.com/jobs/164935-manager-service-operations",
+      "tags": [
+        "Product & Operations",
+        "Full-Time"
+      ],
+      "category": "Operations",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Account Manager",
+      "company": "Clipboard",
+      "url": "https://jobicy.com/jobs/164933-account-manager-21",
+      "tags": [
+        "Customer Support & Success",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Government Security Operations Architect",
+      "company": "Geotab",
+      "url": "https://jobicy.com/jobs/164932-government-security-operations-architect",
+      "tags": [
+        "Cybersecurity",
+        "Full-Time"
+      ],
+      "category": "Operations",
+      "experience_level": "Senior",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Senior / Staff AI Engineer",
+      "company": "Homebound",
+      "url": "https://jobicy.com/jobs/164931-senior-staff-ai-engineer",
       "tags": [
         "Software Engineering",
         "Full-Time"
       ],
       "category": "Technology",
       "experience_level": "Senior",
-      "location_country": "Europe",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Technical Solution Analyst (TSA)",
+      "company": "GridUnity",
+      "url": "https://jobicy.com/jobs/164930-technical-solution-analyst-tsa",
+      "tags": [
+        "Product & Operations",
+        "Full-Time"
+      ],
+      "category": "Operations",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Enterprise Account Executive, West",
+      "company": "Okta",
+      "url": "https://jobicy.com/jobs/164929-enterprise-account-executive-west-3",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Customer Enablement Trainer",
+      "company": "Latent",
+      "url": "https://jobicy.com/jobs/164925-customer-enablement-trainer",
+      "tags": [
+        "Customer Support & Success",
+        "Full-Time"
+      ],
+      "category": "Customer Support",
+      "experience_level": "Mid",
+      "location_country": "United States",
       "location_area": "Not specified",
       "remote": true,
       "salary_min": null,
       "salary_max": null,
       "currency": null,
-      "date_posted": "2026-11-29"
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "General Manager, Industrial Products and Services",
+      "company": "Toptal",
+      "url": "https://jobicy.com/jobs/164924-general-manager-industrial-products-and-services-2",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "Canada",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Senior Coordinator, Talent Partnerships",
+      "company": "Later",
+      "url": "https://jobicy.com/jobs/164923-senior-coordinator-talent-partnerships",
+      "tags": [
+        "Marketing & Sales",
+        "Full-Time"
+      ],
+      "category": "Marketing",
+      "experience_level": "Senior",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "VP, Data Center Power & Site Development",
+      "company": "Lambda",
+      "url": "https://jobicy.com/jobs/164922-vp-data-center-power-site-development",
+      "tags": [
+        "DevOps & Infrastructure",
+        "Full-Time"
+      ],
+      "category": "Technology",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Licensed Mental Health Counselor (LPCC)",
+      "company": "BetterHelp",
+      "url": "https://jobicy.com/jobs/164921-licensed-mental-health-counselor-lpcc",
+      "tags": [
+        "Healthcare & Medical",
+        "Full-Time"
+      ],
+      "category": "Other",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Account Executive",
+      "company": "Twilio",
+      "url": "https://jobicy.com/jobs/164920-account-executive-43",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Product Operations & Support Associate",
+      "company": "Latent",
+      "url": "https://jobicy.com/jobs/164919-product-operations-support-associate",
+      "tags": [
+        "Technical Support",
+        "Full-Time"
+      ],
+      "category": "Operations",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Enterprise Sales Executive, AI Solutions - US-Based",
+      "company": "Toptal",
+      "url": "https://jobicy.com/jobs/164918-enterprise-sales-executive-ai-solutions-us-based",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Manager, Talent Partnerships",
+      "company": "Later",
+      "url": "https://jobicy.com/jobs/164917-manager-talent-partnerships",
+      "tags": [
+        "Marketing & Sales",
+        "Full-Time"
+      ],
+      "category": "Marketing",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "VP, Engineering - Data Center Design",
+      "company": "Lambda",
+      "url": "https://jobicy.com/jobs/164916-vp-engineering-data-center-design",
+      "tags": [
+        "DevOps & Infrastructure",
+        "Full-Time"
+      ],
+      "category": "Technology",
+      "experience_level": "Mid",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Event Coordinator - Stuttgart",
+      "company": "Fever",
+      "url": "https://jobicy.com/jobs/164915-event-coordinator-stuttgart",
+      "tags": [
+        "Project & Program Management",
+        "Part-Time"
+      ],
+      "category": "Other",
+      "experience_level": "Mid",
+      "location_country": "Germany",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Senior Support Engineer",
+      "company": "GitLab",
+      "url": "https://jobicy.com/jobs/164914-senior-support-engineer-4",
+      "tags": [
+        "Technical Support",
+        "Full-Time"
+      ],
+      "category": "Technology",
+      "experience_level": "Senior",
+      "location_country": "South Korea",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Territory Manager (South Wairarapa)",
+      "company": "Halter",
+      "url": "https://jobicy.com/jobs/164913-territory-manager-south-wairarapa",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "New Zealand",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Event Coordinator - Nuremberg",
+      "company": "Fever",
+      "url": "https://jobicy.com/jobs/164912-event-coordinator-nuremberg",
+      "tags": [
+        "Project & Program Management",
+        "Part-Time"
+      ],
+      "category": "Other",
+      "experience_level": "Mid",
+      "location_country": "Germany",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Digital Forensics and Incident Response (DFIR) Analyst | NDA",
+      "company": "GT",
+      "url": "https://jobicy.com/jobs/164910-digital-forensics-and-incident-response-dfir-analyst-nda",
+      "tags": [
+        "Cybersecurity",
+        "Full-Time"
+      ],
+      "category": "Technology",
+      "experience_level": "Mid",
+      "location_country": "Poland",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Fullstack Engineer, Source Code: Repository Services (Ruby)",
+      "company": "GitLab",
+      "url": "https://jobicy.com/jobs/164909-fullstack-engineer-source-code-repository-services-ruby",
+      "tags": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "category": "Technology",
+      "experience_level": "Mid",
+      "location_country": "United Kingdom",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Territory Manager (Port Fairy, Beef)",
+      "company": "Halter",
+      "url": "https://jobicy.com/jobs/164908-territory-manager-port-fairy-beef",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "Australia",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Event Coordinator - Mannheim",
+      "company": "Fever",
+      "url": "https://jobicy.com/jobs/164907-event-coordinator-mannheim",
+      "tags": [
+        "Project & Program Management",
+        "Part-Time"
+      ],
+      "category": "Other",
+      "experience_level": "Mid",
+      "location_country": "Germany",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "APAC Talent Lead",
+      "company": "CAI",
+      "url": "https://jobicy.com/jobs/164906-apac-talent-lead",
+      "tags": [
+        "HR & Recruiting",
+        "Contract"
+      ],
+      "category": "Human Resources",
+      "experience_level": "Senior",
+      "location_country": "Australia",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "AUD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Senior Full Stack Software Engineer, Chef Marketing",
+      "company": "CookUnity",
+      "url": "https://jobicy.com/jobs/164905-senior-full-stack-software-engineer-chef-marketing",
+      "tags": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "category": "Marketing",
+      "experience_level": "Senior",
+      "location_country": "Argentina",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Solutions Delivery Manager",
+      "company": "Zip",
+      "url": "https://jobicy.com/jobs/157721-solutions-delivery-manager",
+      "tags": [
+        "Project & Program Management",
+        "Full-Time"
+      ],
+      "category": "Other",
+      "experience_level": "Mid",
+      "location_country": "Israel",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Territory Manager (Roma)",
+      "company": "Halter",
+      "url": "https://jobicy.com/jobs/157699-territory-manager-roma",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Mid",
+      "location_country": "Australia",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Credit Model Validation Manager",
+      "company": "Monzo",
+      "url": "https://jobicy.com/jobs/157812-credit-model-validation-manager",
+      "tags": [
+        "Finance & Accounting",
+        "Full-Time"
+      ],
+      "category": "Accounting & Finance",
+      "experience_level": "Mid",
+      "location_country": "United Kingdom",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "GBP",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Sr. HR Business Partner",
+      "company": "Thumbtack",
+      "url": "https://jobicy.com/jobs/157809-sr-hr-business-partner",
+      "tags": [
+        "HR & Recruiting",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Senior",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Golang Software Engineer, Commercial Systems",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/157772-golang-software-engineer-commercial-systems",
+      "tags": [
+        "Software Engineering",
+        "Full-Time"
+      ],
+      "category": "Technology",
+      "experience_level": "Mid",
+      "location_country": "EMEA",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Senior Software Engineer, Security Assurance | Germany | Remote",
+      "company": "Grafana Labs",
+      "url": "https://jobicy.com/jobs/157770-senior-software-engineer-security-assurance-germany-remote",
+      "tags": [
+        "Cybersecurity",
+        "Full-Time"
+      ],
+      "category": "Technology",
+      "experience_level": "Senior",
+      "location_country": "United Kingdom",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "EUR",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "General Counsel",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/157768-general-counsel-2",
+      "tags": [
+        "Legal & Compliance",
+        "Full-Time"
+      ],
+      "category": "Other",
+      "experience_level": "Mid",
+      "location_country": "EMEA",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Engineering Manager, Architecture Engineering: Async",
+      "company": "GitLab",
+      "url": "https://jobicy.com/jobs/157766-engineering-manager-architecture-engineering-async",
+      "tags": [
+        "DevOps & Infrastructure",
+        "Full-Time"
+      ],
+      "category": "Technology",
+      "experience_level": "Senior",
+      "location_country": "United Kingdom",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": null,
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Senior Account Executive - West",
+      "company": "Garner Health",
+      "url": "https://jobicy.com/jobs/157757-senior-account-executive-west",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Senior",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
+    },
+    {
+      "source": "Jobicy",
+      "title": "Senior Business Development Executive - Quant Sales",
+      "company": "YipitData",
+      "url": "https://jobicy.com/jobs/157756-senior-business-development-executive-quant-sales",
+      "tags": [
+        "Sales",
+        "Full-Time"
+      ],
+      "category": "Sales",
+      "experience_level": "Senior",
+      "location_country": "United States",
+      "location_area": "Not specified",
+      "remote": true,
+      "salary_min": null,
+      "salary_max": null,
+      "currency": "USD",
+      "date_posted": "2026-11-30"
     }
   ]
 }
